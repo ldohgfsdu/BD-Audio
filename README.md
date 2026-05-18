@@ -14,8 +14,8 @@ BD 调音是一系列以 JM-1 曲线为基准的 AutoEq 配置文件，针对各
 | 原道原点 | [OriG_in/](OriG_in/) | V26.01.01 |
 | HIFIMAN HE400se | [He400se/](He400se/) | V26.01.07 |
 | 原道酱 | [原道酱/](原道酱/) | V25.11.23 |
-| TRN Tears | [Tears/](Tears/) | V25.11.22 |
-| Quck | [Quck/](Quck/) | V25.11.19 |
+| 原道 泪（Tears） | [Tears/](Tears/) | V25.11.22 |
+| 水月雨 夸克（Moondrop Quark） | [Quck/](Quck/) | V25.11.19 |
 
 ## 使用方法
 

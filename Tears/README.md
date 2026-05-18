@@ -1,4 +1,4 @@
-# TRN Tears
+# 原道 泪（Tears）
 
 ## 更新日志
 
