@@ -6,10 +6,13 @@ BD 调音是一系列以 JM-1 曲线为基准的 AutoEq 配置文件，针对各
 
 | 机型 | 目录 | 最新版本 |
 |------|------|----------|
-| OPPO Enco Free4 / 一加 Buds 4 | [Free4/](Free4/) | V25.12.07 |
-| 三星 Galaxy Buds2 Pro | [Buds2_Pro/](Buds2_Pro/) | V25.11.19 |
-| 漫步者 W820NB 双金标版 | [W820NB/](W820NB/) | V25.11.19 |
-| 原道原点 | [OriG_in/](OriG_in/) | V25.11.19 |
+| OPPO Enco Free4 / 一加 Buds 4 | [Free4/](Free4/) | V26.04.19 |
+| Redmi Buds 8 Pro | [Buds8_Pro/](Buds8_Pro/) | V26.02.26 |
+| Daybreak | [Daybreak/](Daybreak/) | V26.03.14 |
+| 三星 Galaxy Buds2 Pro | [Buds2_Pro/](Buds2_Pro/) | V26.01.01 |
+| 漫步者 W820NB 双金标版 | [W820NB/](W820NB/) | V26.01.01 |
+| 原道原点 | [OriG_in/](OriG_in/) | V26.01.01 |
+| HIFIMAN HE400se | [He400se/](He400se/) | V26.01.07 |
 | 原道酱 | [原道酱/](原道酱/) | V25.11.23 |
 | TRN Tears | [Tears/](Tears/) | V25.11.22 |
 | Quck | [Quck/](Quck/) | V25.11.19 |
@@ -19,7 +22,7 @@ BD 调音是一系列以 JM-1 曲线为基准的 AutoEq 配置文件，针对各
 1. 下载对应机型的配置文件（`.txt`）
 2. 使用支持 AutoEq 导入的全局 EQ 软件导入：
 
-- **Flowmix**（推荐）：由 @Akko亚可 开发，使用便捷，界面美观
+- **Flowmix**（推荐）：由 @Akko亚可 开发，支持速颜分享一键导入（复制机型目录下 README 中的颜文字即可）。官方文档：https://docs.flowmix.ykload.com/
 - **Wavelet**：导入前需开启"传统模式"
 
 ## 什么是 BD 调音？
